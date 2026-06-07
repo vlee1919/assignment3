@@ -39,7 +39,7 @@ def calculator():
             continue  # This "continue" means: try again by going back to the top of the loop.
 
         # Now we check what operation the user asked for and call the right function (addition, subtraction, etc.).
-        # Update: Operation class replace the operation functions.
+             # Update: Operation class replace the operation functions.
         if operation == "add":
             result = Operations.addition(num1, num2)  # We call the addition function to add the two numbers.
         elif operation == "subtract":
